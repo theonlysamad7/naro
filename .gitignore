@@ -1,0 +1,53 @@
+# Secrets
+.env
+.env.*
+!.env.example
+web/.env
+web/.env.*
+!web/.env.example
+
+# Dependencies and build output
+node_modules/
+web/node_modules/
+web/.next/
+web/out/
+web/.vercel/
+web/*.tsbuildinfo
+
+# Foundry generated output
+broadcast/
+cache/
+out/
+
+# Legacy and backup material
+legacy-arc-archive/
+backups/
+.review-timing-backup-*/
+.solidity-policy-backup-*/
+*.bak
+*.backup*
+*.before-*
+*.pre-*
+*.arc-backup
+*.fusd-backup
+*.policy-backup
+*.diana-backup
+*.disabled
+
+# Development-only frontend files
+web/data/
+web/src/app/click-test/
+web/src/app/qorex-evm-test/
+web/src/app/qorex-sign-test/
+web/qorechain-sdk-*.tgz
+web/qorex-check.js
+web/wallet-error.txt
+
+# Miscellaneous
+*.log
+.DS_Store
+Thumbs.db
+
+# Additional backup variants
+*-backup
+*.backup-*
