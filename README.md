@@ -208,7 +208,6 @@ All addresses below refer to QoreChain Diana Testnet.
 | BountyEscrowV2 | `0xf49757d704FF878A6aDAe22797Cc8D8DEFc4376C` |
 | TreasuryVault | `0x101019CD2e1747e0b29B864cD9DA1B4f48597F91` |
 | NaroSmartAccountFactory | `0xA79BeC430a1ad9570B67d3599Ce4511eB4002a3c` |
-| fUSD reward token | `0x97143B771D34ddb9130b807b135Ae675A5a963CA` |
 
 ### Network configuration
 
@@ -221,8 +220,8 @@ All addresses below refer to QoreChain Diana Testnet.
 | Native gas token | QOR |
 | EVM RPC | `https://evm-testnet.qore.host` |
 | Explorer | https://explore.qore.network |
-| Reward token | fUSD |
-| Token decimals | 6 |
+| Reward currency | QOR (native currency) |
+| Native currency decimals | 18 |
 
 ---
 
